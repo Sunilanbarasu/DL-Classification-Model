@@ -7,7 +7,7 @@ To develop a neural network classification model for the given dataset.
 The Iris dataset consists of 150 samples from three species of iris flowers (Iris setosa, Iris versicolor, and Iris virginica). Each sample has four features: sepal length, sepal width, petal length, and petal width. The goal is to build a neural network model that can classify a given iris flower into one of these three species based on the provided features.
 
 ## Neural Network Model
-![Uploading image.png…]()
+<img width="942" height="415" alt="image" src="https://github.com/user-attachments/assets/0b8527e4-0f70-4b51-b0a8-240a89a5a444" />
 
 
 ## DESIGN STEPS
